@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heart for Hurt Mission East Africa</title>
+  
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-stone-50 text-stone-900 font-sans antialiased selection:bg-[#f59e0b] selection:text-stone-950">
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 bg-[#082f2c]/95 backdrop-blur-md shadow-lg border-b border-[#f59e0b]/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/brand/logo-primary.jpg" alt="Heart 4 Hurt Logo" class="h-10 sm:h-12 w-auto rounded-lg bg-white p-1 shadow" width="180" height="48">
+      </a>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center space-x-8 text-stone-100 font-semibold text-base tracking-wide">
+        <a href="#vision" class="hover:text-[#f59e0b] transition duration-200">Vision</a>
+        <a href="#updates" class="hover:text-[#f59e0b] transition duration-200">Updates</a>
+        <a href="#kamuli" class="hover:text-[#f59e0b] transition duration-200">Kamuli Vision</a>
+        <a href="#gallery" class="hover:text-[#f59e0b] transition duration-200">Gallery</a>
+        <a href="#prayer" class="hover:text-[#f59e0b] transition duration-200">Prayer</a>
+        <button onclick="openModal('give-modal')" class="bg-[#f59e0b] hover:bg-amber-600 text-stone-950 font-extrabold px-6 py-2.5 rounded-full transition duration-200 shadow-md">
+          Give Now
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button onclick="toggleMobileMenu()" class="md:hidden text-white p-2 focus:outline-none" aria-label="Toggle menu">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#082f2c] border-t border-[#f59e0b]/20 px-6 py-6 space-y-4 shadow-xl">
+      <a href="#vision" onclick="toggleMobileMenu()" class="block text-stone-100 font-semibold text-base hover:text-[#f59e0b]">Vision</a>
+      <a href="#updates" onclick="toggleMobileMenu()" class="block text-stone-100 font-semibold text-base hover:text-[#f59e0b]">Updates</a>
+      <a href="#kamuli" onclick="toggleMobileMenu()" class="block text-stone-100 font-semibold text-base hover:text-[#f59e0b]">Kamuli Vision</a>
+      <a href="#gallery" onclick="toggleMobileMenu()" class="block text-stone-100 font-semibold text-base hover:text-[#f59e0b]">Gallery</a>
+      <a href="#prayer" onclick="toggleMobileMenu()" class="block text-stone-100 font-semibold text-base hover:text-[#f59e0b]">Prayer</a>
+      <button onclick="closeMobileMenu(); openModal('give-modal')" class="w-full bg-[#f59e0b] text-stone-950 font-extrabold py-3 rounded-xl text-center shadow-md">
+        Give Now
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with Strategic Overview Video Button -->
+  <section id="vision" class="relative min-h-[calc(100vh-5rem)] flex flex-col justify-between overflow-hidden bg-[#082f2c]">
+    <div class="absolute inset-0 bg-cover bg-center bg-no-repeat transform scale-105" style="background-image: url('assets/brand/hero-bg.jpg');"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-[#082f2c]/95 via-[#082f2c]/85 to-[#082f2c]/40"></div>
+    
+    <!-- Top Live Field Badge -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 w-full flex justify-start">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#f59e0b]/20 text-[#f59e0b] border border-[#f59e0b]/40 text-xs sm:text-sm font-bold backdrop-blur-sm shadow-sm">
+        <span class="relative flex h-2.5 w-2.5 sm:h-3 sm:w-3">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 sm:h-3 sm:w-3 bg-emerald-500"></span>
+        </span>
+        LIVE FIELD: Kenya • Uganda • Rwanda • Congo • Burundi
+      </div>
+    </div>
+
+    <!-- Center Hero Content -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-white w-full my-auto">
+      <div class="max-w-2xl">
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight sm:leading-none mb-3 sm:mb-4 text-white drop-shadow-md">
+          Reaching the Hurting, Raising Disciples.
+        </h1>
+        <p class="text-stone-200 italic font-medium text-sm sm:text-lg mb-3 sm:mb-4">
+          "The harvest truly is plentiful, but the laborers are few..." — Matthew 9:37–38
+        </p>
+        <p class="text-stone-100 font-normal text-sm sm:text-lg mb-5 sm:mb-6 leading-relaxed">
+          Equipping Sunday school teachers, parents, and leaders to disciple children, teenagers, and rural communities across East Africa through God's word.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+          <!-- Main Mission Video Trigger -->
+          <button onclick="openYouTubeModal('8PNYiEmok3Y')" class="bg-[#f59e0b] hover:bg-amber-600 text-stone-950 font-extrabold px-6 py-3 sm:px-7 sm:py-3.5 rounded-xl transition duration-200 shadow-xl flex items-center justify-center gap-2 text-sm sm:text-base">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            Watch Mission Video
+          </button>
+          <a href="#kamuli" class="bg-white/15 hover:bg-white/25 backdrop-blur text-white border border-white/40 font-bold px-6 py-3 sm:px-6 sm:py-3.5 rounded-xl transition duration-200 text-center text-sm sm:text-base">
+            Kamuli Land Campaign
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Metrics Bar -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-6 w-full text-white">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-center bg-[#082f2c]/85 backdrop-blur-md p-4 sm:p-5 rounded-2xl border border-[#f59e0b]/30 shadow-2xl">
+        <div class="p-2 sm:p-3 bg-white/5 rounded-xl border border-white/10">
+          <h3 class="text-xl sm:text-3xl font-black text-[#f59e0b]">300+</h3>
+          <p class="text-stone-200 text-xs sm:text-sm font-semibold mt-0.5 sm:mt-1">Children Reached</p>
+        </div>
+        <div class="p-2 sm:p-3 bg-white/5 rounded-xl border border-white/10">
+          <h3 class="text-xl sm:text-3xl font-black text-[#f59e0b]">5+</h3>
+          <p class="text-stone-200 text-xs sm:text-sm font-semibold mt-0.5 sm:mt-1">Target Nations</p>
+        </div>
+        <div class="p-2 sm:p-3 bg-white/5 rounded-xl border border-white/10">
+          <h3 class="text-xl sm:text-3xl font-black text-[#f59e0b]">5 Acres</h3>
+          <p class="text-stone-200 text-xs sm:text-sm font-semibold mt-0.5 sm:mt-1">Kamuli Land Goal</p>
+        </div>
+        <div class="p-2 sm:p-3 bg-white/5 rounded-xl border border-white/10">
+          <h3 class="text-xl sm:text-3xl font-black text-[#f59e0b]">8 Modules</h3>
+          <p class="text-stone-200 text-xs sm:text-sm font-semibold mt-0.5 sm:mt-1">Caregiver Training</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Field Reports Section -->
+  <section id="updates" class="py-16 sm:py-20 bg-stone-100 border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+        <div>
+          <span class="text-[#f59e0b] text-sm font-bold uppercase tracking-widest">Field Reports</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#082f2c] mt-1">Ministry Field Updates & Tutorials</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="updates-grid">
+        <!-- Video 2: Episode 3 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200 flex flex-col">
+          <div class="relative group cursor-pointer aspect-video bg-stone-900" onclick="openYouTubeModal('0HwwOSVD59Q')">
+            <img src="https://img.youtube.com/vi/0HwwOSVD59Q/hqdefault.jpg" alt="Teacher Tutorials Ep 3" class="h-56 w-full object-cover group-hover:opacity-80 transition duration-300">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-14 h-14 bg-[#f59e0b] text-stone-950 rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition duration-200">
+                <svg class="w-6 h-6 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <span class="text-xs font-bold text-[#082f2c] bg-[#f59e0b]/20 px-3 py-1 rounded-full w-max mb-3">TEACHER TUTORIALS</span>
+            <h3 class="font-bold text-xl mb-2 text-[#082f2c]">Teacher Tutorials — Episode 3</h3>
+            <p class="text-stone-600 text-sm mb-6 flex-grow">Practical tools and strategies for equipping Sunday school teachers and leaders in child ministry.</p>
+            <button onclick="openYouTubeModal('0HwwOSVD59Q')" class="text-[#082f2c] font-bold text-sm flex items-center gap-1 hover:text-[#f59e0b] transition duration-200">
+              Watch Episode 3 &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Video 3: Episode 1 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200 flex flex-col">
+          <div class="relative group cursor-pointer aspect-video bg-stone-900" onclick="openYouTubeModal('FtBo_ndgeww')">
+            <img src="https://img.youtube.com/vi/FtBo_ndgeww/hqdefault.jpg" alt="Teacher Tutorials Ep 1" class="h-56 w-full object-cover group-hover:opacity-80 transition duration-300">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-14 h-14 bg-[#f59e0b] text-stone-950 rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition duration-200">
+                <svg class="w-6 h-6 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <span class="text-xs font-bold text-[#082f2c] bg-[#f59e0b]/20 px-3 py-1 rounded-full w-max mb-3">HOLISTIC TRAINING</span>
+            <h3 class="font-bold text-xl mb-2 text-[#082f2c]">Teacher Tutorials — Episode 1</h3>
+            <p class="text-stone-600 text-sm mb-6 flex-grow">Holistic child teaching based on Proverbs 22:6—nurturing social, physical, mental, and spiritual growth.</p>
+            <button onclick="openYouTubeModal('FtBo_ndgeww')" class="text-[#082f2c] font-bold text-sm flex items-center gap-1 hover:text-[#f59e0b] transition duration-200">
+              Watch Episode 1 &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Video 4: Episode 2 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-200 flex flex-col">
+          <div class="relative group cursor-pointer aspect-video bg-stone-900" onclick="openYouTubeModal('P3nXybP-CVY')">
+            <img src="https://img.youtube.com/vi/P3nXybP-CVY/hqdefault.jpg" alt="Teacher Tutorials Ep 2" class="h-56 w-full object-cover group-hover:opacity-80 transition duration-300">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div class="w-14 h-14 bg-[#f59e0b] text-stone-950 rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition duration-200">
+                <svg class="w-6 h-6 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col flex-grow">
+            <span class="text-xs font-bold text-[#082f2c] bg-[#f59e0b]/20 px-3 py-1 rounded-full w-max mb-3">DISCIPLESHIP</span>
+            <h3 class="font-bold text-xl mb-2 text-[#082f2c]">Teacher Tutorials — Episode 2</h3>
+            <p class="text-stone-600 text-sm mb-6 flex-grow">Engaging lessons and interactive activities for instilling a love for God's word in young hearts.</p>
+            <button onclick="openYouTubeModal('P3nXybP-CVY')" class="text-[#082f2c] font-bold text-sm flex items-center gap-1 hover:text-[#f59e0b] transition duration-200">
+              Watch Episode 2 &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kamuli Vision & Land Campaign Section -->
+  <section id="kamuli" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-[#082f2c] rounded-3xl text-white p-6 sm:p-12 shadow-2xl relative overflow-hidden border border-[#f59e0b]/30">
+      <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-[#f59e0b]/10 rounded-full blur-3xl pointer-events-none"></div>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <span class="inline-block px-4 py-1 rounded-full bg-[#f59e0b] text-stone-950 font-bold text-xs uppercase tracking-wider mb-4">
+            Key Strategic Project
+          </span>
+          <h2 class="text-3xl sm:text-5xl font-extrabold mb-6 leading-tight">The Kamuli Centre: 5 Acres of Hope</h2>
+          <p class="text-stone-300 text-base sm:text-lg mb-6 leading-relaxed">
+            Kamuli District in Eastern Uganda is home to over 540,252 people facing high youth vulnerability. We are securing 5 acres of land to construct a permanent hub for discipleship, organic smart farming, and community protection.
+          </p>
+          
+          <div class="bg-white/10 rounded-2xl p-6 border border-white/10 mb-8">
+            <div class="flex justify-between items-center mb-2 font-semibold text-sm">
+              <span>Goal Progress: 2 of 5 Acres Secured</span>
+              <span class="text-[#f59e0b]">40% Funded</span>
+            </div>
+            <div class="w-full bg-stone-800 h-3 rounded-full overflow-hidden mb-4">
+              <div class="bg-[#f59e0b] h-full w-[40%] rounded-full"></div>
+            </div>
+            <div class="flex justify-between text-xs text-stone-300">
+              <span>Target: 5 Acres (~$15,000 USD total)</span>
+              <span>Remaining: 3 Acres (~$9,000 USD)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Land Sponsorship Calculator Widget -->
+        <div class="lg:col-span-5 bg-white text-stone-900 rounded-2xl p-6 sm:p-8 shadow-xl">
+          <h3 class="text-xl font-bold mb-2">Land Sponsorship Calculator</h3>
+          <p class="text-stone-500 text-xs mb-6">1 Acre = $3,000 USD (11,000,000 UGX)</p>
+          
+          <label class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-2">Select Portion to Sponsor:</label>
+          <div class="grid grid-cols-4 gap-2 mb-6">
+            <button onclick="setLandPortion(0.25, 750)" class="land-btn p-3 rounded-xl border border-stone-300 font-bold text-sm hover:border-[#082f2c] transition duration-200">1/4</button>
+            <button onclick="setLandPortion(0.5, 1500)" class="land-btn p-3 rounded-xl border border-stone-300 font-bold text-sm hover:border-[#082f2c] transition duration-200">1/2</button>
+            <button onclick="setLandPortion(1, 3000)" class="land-btn p-3 rounded-xl border border-stone-300 font-bold text-sm active-land transition duration-200">1 Acre</button>
+            <button onclick="setLandPortion(2, 6000)" class="land-btn p-3 rounded-xl border border-stone-300 font-bold text-sm hover:border-[#082f2c] transition duration-200">2 Acres</button>
+          </div>
+
+          <div class="bg-stone-50 p-4 rounded-xl border border-stone-200 mb-6">
+            <p class="text-xs text-stone-500">Estimated Investment</p>
+            <h4 id="calc-price" class="text-3xl font-extrabold text-[#082f2c] mt-1">$3,000 USD</h4>
+            <p id="calc-ugx" class="text-xs text-stone-400 mt-0.5">~11,000,000 UGX</p>
+          </div>
+
+          <button onclick="openModal('give-modal')" class="w-full bg-[#f59e0b] hover:bg-amber-600 text-stone-950 font-bold py-3.5 rounded-xl transition duration-200 shadow-md flex items-center justify-center gap-2">
+            Give via M-Pesa / Card Prompt
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Gallery Section -->
+  <section id="gallery" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-[#f59e0b] text-sm font-bold uppercase tracking-widest">Visual Journey</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-[#082f2c] mt-2 mb-4">Ministry Photo Gallery</h2>
+      <p class="text-stone-600">Snapshots of hope, joy, and transformation from our field visits across East Africa.</p>
+      
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mt-8" id="filter-buttons">
+        <button onclick="filterGallery('outreach')" id="btn-outreach" class="filter-btn active-tab px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200">Outreach</button>
+        <button onclick="filterGallery('discipleship')" id="btn-discipleship" class="filter-btn default-tab px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200">Discipleship</button>
+        <button onclick="filterGallery('sports')" id="btn-sports" class="filter-btn default-tab px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200">Sports</button>
+        <button onclick="filterGallery('trainings')" id="btn-trainings" class="filter-btn default-tab px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200">Trainings</button>
+      </div>
+    </div>
+
+    <!-- Responsive Grid Gallery -->
+    <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 min-h-[400px]">
+      <!-- Dynamic lazy-loaded cards injected via script.js -->
+    </div>
+  </section>
+
+  <!-- Interactive Prayer Board Section -->
+  <section id="prayer" class="py-16 sm:py-20 bg-stone-100 border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-[#f59e0b] text-sm font-bold uppercase tracking-widest">Spiritual Shield</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#082f2c] mt-2">Interactive Prayer Board</h2>
+        <p class="text-stone-600 text-sm mt-2">Stand in the gap with us. Submit your request or lift up open needs from our East Africa mission field.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Submit Request Form -->
+        <div class="lg:col-span-5 bg-white p-6 sm:p-8 rounded-2xl shadow-md border border-stone-200">
+          <h3 class="font-bold text-xl text-[#082f2c] mb-1">Submit Prayer Request</h3>
+          <p class="text-stone-500 text-xs mb-6">Your prayer request will be received by our core prayer team.</p>
+          
+          <form onsubmit="handlePrayerSubmit(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">Your Name / Title *</label>
+              <input type="text" id="prayer-name" required placeholder="e.g. Sister Mary or Anonymous" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-[#082f2c] text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">Location</label>
+              <input type="text" id="prayer-location" placeholder="e.g. Nairobi, Kenya or USA" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-[#082f2c] text-sm">
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">Prayer Request *</label>
+              <textarea id="prayer-text" rows="4" required placeholder="Share your prayer request..." class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:outline-none focus:border-[#082f2c] text-sm"></textarea>
+            </div>
+            <div class="flex items-center gap-2">
+              <input type="checkbox" id="public-consent" checked class="rounded border-stone-300 text-[#082f2c] focus:ring-[#082f2c]">
+              <label for="public-consent" class="text-xs text-stone-600">Post on public Prayer Board</label>
+            </div>
+            <button type="submit" class="w-full bg-[#082f2c] hover:bg-[#062422] text-white font-bold py-3.5 rounded-xl transition duration-200 shadow-md">
+              Submit Request
+            </button>
+          </form>
+        </div>
+
+        <!-- Active Prayer Requests Board -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="flex justify-between items-center bg-white p-4 rounded-xl border border-stone-200">
+            <span class="font-bold text-sm text-[#082f2c]">Active Field Prayer Requests</span>
+            <span class="text-xs text-emerald-600 font-semibold bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 animate-pulse">Updated Live</span>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-md border border-stone-200 relative">
+            <span class="absolute top-6 right-6 text-xs font-bold bg-[#f59e0b]/20 text-stone-950 px-3 py-1 rounded-full">Land Goal</span>
+            <span class="text-xs font-bold text-stone-400 uppercase tracking-wider">From: Mission Field Team • Uganda</span>
+            <h4 class="font-bold text-lg text-[#082f2c] mt-1 mb-2">Land Title Documentation in Kamuli</h4>
+            <p class="text-stone-600 text-sm mb-4">Pray for smooth completion of official government land documentation and clear boundaries as we finalize legal purchase agreements.</p>
+            <div class="flex items-center justify-between pt-4 border-t border-stone-100 flex-wrap gap-2">
+              <div class="flex items-center gap-3">
+                <button onclick="incrementPrayerCount(this)" class="prayer-btn px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold transition duration-200 flex items-center gap-1.5">
+                  <span>❤️ I Prayed For This</span> <span class="count font-extrabold text-[#082f2c]">(48)</span>
+                </button>
+                <span class="prayer-msg text-xs font-semibold text-emerald-600 hidden"></span>
+              </div>
+              <span class="text-xs text-stone-400">2 hours ago</span>
+            </div>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-md border border-stone-200 relative">
+            <span class="absolute top-6 right-6 text-xs font-bold bg-[#082f2c]/10 text-[#082f2c] px-3 py-1 rounded-full">Youth Ministry</span>
+            <span class="text-xs font-bold text-stone-400 uppercase tracking-wider">From: Sister Sarah • Busia</span>
+            <h4 class="font-bold text-lg text-[#082f2c] mt-1 mb-2">Bibles & Workbooks for 300 Children</h4>
+            <p class="text-stone-600 text-sm mb-4">Pray for provision of printed Swahili and Luganda Bibles and children's foundational workbooks for weekly discipleship.</p>
+            <div class="flex items-center justify-between pt-4 border-t border-stone-100 flex-wrap gap-2">
+              <div class="flex items-center gap-3">
+                <button onclick="incrementPrayerCount(this)" class="prayer-btn px-4 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold transition duration-200 flex items-center gap-1.5">
+                  <span>❤️ I Prayed For This</span> <span class="count font-extrabold text-[#082f2c]">(32)</span>
+                </button>
+                <span class="prayer-msg text-xs font-semibold text-emerald-600 hidden"></span>
+              </div>
+              <span class="text-xs text-stone-400">5 hours ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+      <div class="flex items-center gap-3">
+        <img src="assets/brand/logo-secondary.jpg" alt="Heart 4 Hurt" class="h-10 w-auto rounded bg-white p-1">
+        <div>
+          <h4 class="font-bold text-white">HEART 4 HURT MISSION</h4>
+          <p class="text-xs text-stone-500">Mission East Africa</p>
+        </div>
+      </div>
+      <div>
+        <h5 class="text-stone-200 font-bold text-sm mb-2">Quick Links</h5>
+        <div class="flex flex-wrap gap-4 text-xs">
+          <a href="#vision" class="hover:text-[#f59e0b]">Vision</a>
+          <a href="#updates" class="hover:text-[#f59e0b]">Field Reports</a>
+          <a href="#kamuli" class="hover:text-[#f59e0b]">Kamuli 5-Acre Goal</a>
+          <a href="#prayer" class="hover:text-[#f59e0b]">Prayer Board</a>
+        </div>
+      </div>
+      <div class="text-right text-xs">
+        <p class="text-stone-300 font-semibold">Ricky Kinyanjui (Director)</p>
+        <p class="text-stone-400">+254 707 799 937</p>
+        <p class="text-stone-400">rickykinyanjui@gmail.com</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-6 border-t border-stone-800 flex justify-between text-xs text-stone-500">
+      <p>&copy; 2026 Heart 4 Hurt Mission East Africa. All Rights Reserved.</p>
+      <p>To God be the glory.</p>
+    </div>
+  </footer>
+
+  <!-- Global Responsive YouTube Video Modal -->
+  <div id="youtube-modal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4 backdrop-blur-sm">
+    <button onclick="closeYouTubeModal()" aria-label="Close modal" class="absolute top-6 right-6 text-white text-4xl font-light hover:text-[#f59e0b] transition duration-200 z-50">&times;</button>
+    <div class="w-full max-w-4xl aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl border border-stone-800">
+      <iframe id="youtube-player" class="w-full h-full" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- Global Give Modal -->
+  <div id="give-modal" class="fixed inset-0 z-50 bg-black/80 hidden items-center justify-center p-4 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 relative text-stone-900 shadow-2xl">
+      <button onclick="closeModal('give-modal')" class="absolute top-5 right-5 text-stone-400 hover:text-stone-700 text-2xl font-bold">&times;</button>
+      <div class="flex items-center gap-3 mb-6">
+        <div class="w-10 h-10 rounded-full bg-[#f59e0b]/20 flex items-center justify-center text-[#f59e0b] font-bold">💛</div>
+        <div>
+          <h3 class="font-bold text-lg text-[#082f2c]">Financial Partnership</h3>
+          <p class="text-stone-500 text-xs">Choose your preferred giving channel below</p>
+        </div>
+      </div>
+      
+      <div class="space-y-4">
+        <div class="p-4 rounded-2xl border border-stone-200 bg-stone-50">
+          <h4 class="font-bold text-sm text-[#082f2c]">Manual M-PESA Transfer</h4>
+          <p class="text-stone-600 text-xs mt-0.5">Recipient: <strong>Ricky Kinyanjui</strong> (+254 707 799 937)</p>
+          <button onclick="copyPhone('+254707799937')" class="mt-3 w-full bg-[#082f2c] hover:bg-[#062422] text-white font-bold py-2.5 rounded-xl text-xs transition duration-200">
+            Copy Phone Number
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
