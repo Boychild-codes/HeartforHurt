@@ -3,7 +3,7 @@ const galleryItems = [
   // Outreach
   { category: 'outreach', src: 'assets/outreach/outreach-gathering.jpg', title: 'Community Outreach Gathering', tag: 'Field Outreach' },
   { category: 'outreach', src: 'assets/outreach/outreach-group-1.jpg', title: 'Outreach Fellowship Group', tag: 'Community Support' },
-  { category: 'outreach', src: 'assets/outreach/outreach-prayers.jpg', title: 'Prayers with Students', tag: 'Outreach' },
+  { category: 'outreach', src: 'assets/outreach/outreach-prayers.jpg', title: 'Outreach & Prayer with Students', tag: 'Outreach' },
   { category: 'outreach', src: 'assets/outreach/outreach-session.jpg', title: 'Field Session & Care', tag: 'Outreach' },
   { category: 'outreach', src: 'assets/outreach/outreach-young-ones.jpg', title: 'Supporting Young Ones', tag: 'Child Support' },
 
